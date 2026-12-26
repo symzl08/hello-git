@@ -1,0 +1,32 @@
+# 编译产物
+*.o
+*.obj
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.axf
+*.d
+*.crf
+*.dep
+*.lnp
+*.htm
+
+# 工程/IDE 生成目录
+Objects/
+Listings/
+DebugConfig/
+RTE/
+MDK-ARM/*/
+build/
+Build/
+Debug/
+Release/
+
+# 系统与编辑器
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
